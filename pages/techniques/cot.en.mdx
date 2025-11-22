@@ -8,6 +8,8 @@ import AUTOCOT from '../../img/auto-cot.png'
 
 
 ## Chain-of-Thought (CoT) Prompting
+> 提示的同时给出对应的推倒过程，增加对应的准确性
+> 假如没有训练过，通过记忆优化，可能会让结果变得更精确
 
 <Screenshot src={COT} alt="COT" />
 
@@ -100,7 +102,13 @@ It's impressive that this simple prompt is effective at this task. This is parti
 
 ## Automatic Chain-of-Thought (Auto-CoT)
 
-When applying chain-of-thought prompting with demonstrations, the process involves hand-crafting effective and diverse examples. This manual effort could lead to suboptimal solutions. [Zhang et al. (2022)](https://arxiv.org/abs/2210.03493) propose an approach to eliminate manual efforts by leveraging LLMs with "Let's think step by step" prompt to generate reasoning chains for demonstrations one by one. This automatic process can still end up with mistakes in generated chains. To mitigate the effects of the mistakes, the diversity of demonstrations matter. This work proposes Auto-CoT, which samples questions with diversity and generates reasoning chains to construct the demonstrations. 
+When applying chain-of-thought prompting with demonstrations, the process involves hand-crafting effective and diverse examples.
+This manual effort could lead to suboptimal solutions.
+[Zhang et al. (2022)](https://arxiv.org/abs/2210.03493) propose an approach to eliminate manual
+efforts by leveraging LLMs with "Let's think step by step" prompt to generate reasoning chains for demonstrations one by one.
+This automatic process can still end up with mistakes in generated chains.
+To mitigate the effects of the mistakes, the diversity of demonstrations matter.
+This work proposes Auto-CoT, which samples questions with diversity and generates reasoning chains to construct the demonstrations.
 
 Auto-CoT consists of two main stages:
 
